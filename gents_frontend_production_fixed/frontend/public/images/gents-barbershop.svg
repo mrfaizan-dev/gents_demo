@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 900" role="img" aria-label="Traditional barbershop shaving ritual illustration">
+  <defs><linearGradient id="wall" x1="0" y1="0" x2="0" y2="1"><stop stop-color="#d7d0c3"/><stop offset="1" stop-color="#9c8f7c"/></linearGradient></defs>
+  <rect width="1000" height="900" fill="url(#wall)"/>
+  <rect x="90" y="90" width="820" height="600" fill="#282522"/>
+  <rect x="120" y="120" width="760" height="540" fill="#d3c8b5"/>
+  <path d="M120 540h760v120H120z" fill="#6d5140"/>
+  <path d="M250 470c45-200 190-250 250-250s205 50 250 250" fill="#f0e7d7"/>
+  <ellipse cx="500" cy="405" rx="155" ry="185" fill="#c79d79"/>
+  <path d="M346 385c12-120 75-180 154-180s142 60 154 180c-50-38-100-52-154-52s-104 14-154 52" fill="#382a23"/>
+  <path d="M378 440c35 35 65 48 122 48s87-13 122-48" fill="none" stroke="#6f4534" stroke-width="19" stroke-linecap="round"/>
+  <path d="M410 510c38 75 142 75 180 0" fill="none" stroke="#f6f0e8" stroke-width="30" stroke-linecap="round"/>
+  <path d="M220 690h560" stroke="#eee5d8" stroke-width="12"/>
+  <text x="500" y="790" text-anchor="middle" font-family="Georgia,serif" font-size="44" letter-spacing="13" fill="#f7f1e7">THE GENTS RITUAL</text>
+</svg>

@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 900" role="img" aria-label="Classic GENTS grooming still life">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#ded8cd"/><stop offset="1" stop-color="#a49a88"/></linearGradient>
+    <linearGradient id="metal" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#6d6b67"/><stop offset=".45" stop-color="#eee9de"/><stop offset="1" stop-color="#65615b"/></linearGradient>
+  </defs>
+  <rect width="1200" height="900" fill="url(#bg)"/>
+  <rect x="0" y="610" width="1200" height="290" fill="#6d5a49" opacity=".55"/>
+  <ellipse cx="610" cy="700" rx="370" ry="70" fill="#332b25" opacity=".2"/>
+  <path d="M320 580h560l-42 130H362z" fill="#242321"/>
+  <path d="M365 570h470v22H365z" fill="url(#metal)"/>
+  <path d="M475 560c-20-160 35-280 135-280s155 120 135 280z" fill="#262523"/>
+  <path d="M500 555c-8-135 35-228 110-228s118 93 110 228z" fill="#c9bba4"/>
+  <path d="M570 300c-16-75-8-136 42-176 49 37 58 101 40 176" fill="#3c3028"/>
+  <path d="M595 299c-10-88-8-135 17-175 28 40 29 95 18 175" fill="#b68b58"/>
+  <path d="M845 360l72-35 65 250-69 20z" fill="url(#metal)"/>
+  <path d="M875 330l68-34 26 52-69 35z" fill="#252422"/>
+  <text x="600" y="815" text-anchor="middle" font-family="Georgia,serif" font-size="56" letter-spacing="18" fill="#f4efe6">GENTS</text>
+</svg>

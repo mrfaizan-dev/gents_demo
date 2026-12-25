@@ -1,0 +1,17 @@
+{
+  "name": "gents-demo",
+  "version": "1.0.0",
+  "private": true,
+  "workspaces": [
+    "frontend"
+  ],
+  "scripts": {
+    "dev": "npm run dev --workspace=gents-concierge-frontend",
+    "build": "npm run build --workspace=gents-concierge-frontend",
+    "start": "npm run start --workspace=gents-concierge-frontend",
+    "lint": "npm run lint --workspace=gents-concierge-frontend"
+  },
+  "engines": {
+    "node": ">=20.9.0"
+  }
+}
